@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Feliz año nuevo amorcito</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #0b1522;
+        position: relative;
+      }
+
+      .heart {
+        height: 70px;
+        width: 70px;
+        background: #b304b3;
+        position: relative;
+        transform: rotate(-45deg);
+        box-shadow: -10px 10px 90px #b304b3;
+        animation: heart 0.6s linear infinite;
+        margin-bottom: 50px;
+      }
+
+      @keyframes heart {
+        0% {
+          transform: rotate(-45deg) scale(1.07);
+        }
+        80% {
+          transform: rotate(-45deg) scale(1);
+        }
+        100% {
+          transform: rotate(-45deg) scale(0.8);
+        }
+      }
+
+      .heart::before {
+        content: "";
+        position: absolute;
+        height: 70px;
+        width: 70px;
+        background: #b304b3;
+        top: -50%;
+        border-radius: 50px;
+        box-shadow: -10px -10px 90px #b304b3;
+      }
+
+      .heart::after {
+        content: "";
+        position: absolute;
+        height: 70px;
+        width: 70px;
+        background: #b304b3;
+        right: -50%;
+        border-radius: 50px;
+        box-shadow: 10px 10px 90px #b304b3;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
+      h1 {
+        color: aliceblue;
+        text-align: center;
+        font-family: "Press Start 2P", cursive;
+        margin: 0;
+        position: relative;
+        font-size: 16px;
+        text-shadow: 4px 4px 0 #000;
+        letter-spacing: 2px;
+        animation: blink 1s infinite;
+      }
+
+      @keyframes blink {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.7;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="heart"></div>
+      <h1>Feliz año nuevo amorcito</h1>
+      <h1></h1>
+      <h1>
+        El año esta por acabar...y solo quiero agradecer por haberte <br />
+        conocido, no puedo evitar pensar en la suerte que tuve en encontrar
+        <br />
+        una personita tan bella como tu. Mi unico deseo es tenerte no solo este
+        <br />
+        año, quiero seguir a tu lado el proximo y asi sucesivamente,
+        <br />porque llenas de calidez mi corazón, porque te amo y miles de
+        cosas <br />
+        más. Quiero cerrar este año recordandote lo especial que eres,<br />
+        y no solo para mi. me haces muy feliz aunque no lo parezca <br />Y para
+        empezar bien este año te dire te amo en 100 idiomas diferentes:<br />
+        <br />1. Español: Te amo<br />
+        <br />2. Inglés: I love you<br />
+        <br />3. Francés: Je t'aime<br />
+        <br />4. Italiano: Ti amo<br />
+        <br />5. Portugués: Eu te amo<br />
+        <br />6. Alemán: Ich liebe dich<br />
+        <br />7. Holandés: Ik hou van jou<br />
+        <br />8. Sueco: Jag älskar dig<br />
+        <br />9. Noruego: Jeg elsker deg<br />
+        <br />10. Danés: Jeg elsker dig<br />
+        <br />11. Finés: Rakastan sinua<br />
+        <br />12. Islandés: Ég elska þig<br />
+        <br />13. Irlandés: Taim i' ngra leat<br />
+        <br />14. Escocés gaélico: Tha gaol agam ort<br />
+        <br />15. Galés: Rwy'n dy garu di<br />
+        <br />16. Maltés: Inħobbo<br />
+        <br />17. Griego: Σ' αγαπώ (S'agapó)<br />
+        <br />18. Ruso: Я тебя люблю (Ya tebya lyublyu)<br />
+        <br />19. Ucraniano: Я тебе люблю (Ya tebe lyubliu)<br />
+        <br />20. Bielorruso: Я цябе люблю (Ya tsyabe lyublyu)<br />
+        <br />21. Polaco: Kocham cię<br />
+        <br />22. Checo: Miluji tě<br />
+        <br />23. Eslovaco: L'úbim ťa<br />
+        <br />24. Esloveno: Ljubim te<br />
+        <br />25. Croata: Volim te<br />
+        <br />26. Serbio: Волим те (Volim te)<br />
+        <br />27. Bosnio: Volim te<br />
+        <br />28. Macedonio: Те сакам (Te sakam)<br />
+        <br />29. Búlgaro: Обичам те (Obicham te)<br />
+        <br />30. Húngaro: Szeretlek<br />
+        <br />31. Rumano: Te iubesc<br />
+        <br />32. Albanés: Të dua<br />
+        <br />33. Turco: Seni seviyorum<br />
+        <br />34. Armenio: Yes k'ez sirum em<br />
+        <br />35. Georgiano: Mikvarxar<br />
+        <br />36. Persa (Farsi): Dooset dāram<br />
+        <br />37. Kurdo: Ez te hezdikim<br />
+        <br />38. Árabe: أحبك (Ahibbuka / Ahibbuki)<br />
+        <br />39. Hebreo: אני אוהב אותך (Ani ohev otach / Ani ohevet otcha)<br />
+        <br />40. Maltés: Inħobbok<br />
+        <br />41. Hindi: मैं तुमसे प्यार करता हूँ (Main tumse pyar karta
+        hoon)<br />
+        <br />42. Bengalí: আমি তোমাকে ভালোবাসি (Ami tomake bhalobashi)<br />
+        <br />43. Urdu: میں تم سے پیار کرتا ہوں (Main tum se pyar karta hoon)<br />
+        <br />44. Punjabi: Main tenu pyar karda haan<br />
+        <br />45. Gujarati: Hum tane prīt karum chum<br />
+        <br />46. Maratí: मी तुझ्यावर प्रेम करतो (Mi tujhyavar prem karto)<br />
+        <br />47. Tamil: நான் உன்னை காதலிக்கிறேன் (Naan unnai kaadhalikkiren)<br />
+        <br />48. Canarés: Naanu ninna preetisuttene<br />
+        <br />49. Telugu: Nenu ninnu premistunnanu<br />
+        <br />50. Malayalam: ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു (Njan ninne
+        snehikkunnu)<br />
+        <br />51. Nepalí: म तिमीलाई मायागर्छु (Ma timilai maya garchu)<br />
+        <br />52. Sinhala: Mama oyata adarei<br />
+        <br />53. Dzongkha: Nga chey la ga wai yin<br />
+        <br />54. Tibetano: Nga khyed la ga-po yin<br />
+        <br />55. Chino mandarín: 我爱你 (Wǒ ài nǐ)<br />
+        <br />56. Chino cantonés: 我愛你 (Ngo oi nei)<br />
+        <br />57. Japonés: 愛してる (Aishiteru)<br />
+        <br />58. Coreano: 사랑해 (Saranghae)<br />
+        <br />59. Indonesio: Aku cinta kamu<br />
+        <br />60. Malayo: Saya cintakan awak<br />
+        <br />61. Filipino (Tagalo): Mahal kita<br />
+        <br />62. Javanés: Aku tresna sampeyan<br />
+        <br />63. Sundanés: Abdi bogoh ka anjeun<br />
+        <br />64. Vietnamita: Anh yêu em / Em yêu anh<br />
+        <br />65. Tailandés: ฉันรักคุณ (Chan rak khun)<br />
+        <br />66. Lao: ຂ້ອຍຮັກເຈົ້າ (Khoi hak chao)<br />
+        <br />67. Khmer: ខ្ញុំស្រលាញ់អ្នក (Khnhom sralanh anak)<br />
+        <br />68. Mongol: Би чамд хайртай (Bi chamd khairtai)<br />
+        <br />69. Uigur: Men seni sevimän<br />
+        <br />70. Kazajo: Мен сені жақсы көремін (Men seni jaksy köremin)<br />
+        <br />71. Uzbeko: Men seni sevaman<br />
+        <br />72. Turcomano: Men seni söýýän<br />
+        <br />73. Tayiko: Ман туро дӯст медорам (Man turo dust medoram)<br />
+        <br />74. Kirguís: Мен сени жакшы көрөм (Men seni jakshy köröm)<br />
+        <br />75. Pashto: Za ta sara meena laram<br />
+        <br />76. Swahili: Nakupenda<br />
+        <br />77. Zulú: Ngiyakuthanda<br />
+        <br />78. Xhosa: Ndiyakuthanda<br />
+        <br />79. Sesotho: Kea u rata<br />
+        <br />80. Shona: Ndinokuda<br />
+        <br />81. Yoruba: Mo nife re<br />
+        <br />82. Igbo: A hụrụ m gị n'anya<br />
+        <br />83. Hausa: Ina son ki/ka<br />
+        <br />84. Amhárico: እወድሃለሁ (Ewedihalehu)<br />
+        <br />85. Tigrinya: Yfetweka<br />
+        <br />86. Somali: Waan ku jeclahay<br />
+        <br />87. Malagasy: Tiako ianao<br />
+        <br />88. Maorí: Aroha au ki a koe<br />
+        <br />89. Samoano: Ou te alofa ia te oe<br />
+        <br />90. Tonga: Oku ou 'ofa atu<br />
+        <br />91. Fiyiano: Au domoni iko<br />
+        <br />92. Hawaiano: Aloha wau iā 'oe<br />
+        <br />93. Navajo: Ayóó ánííníshní<br />
+        <br />94. Quechua: Kuyayki<br />
+        <br />95. Aymara: Nayax jumar munta<br />
+        <br />96. Guaraní: Rohayhu<br />
+        <br />97. Mapudungun: Inaymi ñi piuke<br />
+        <br />98. Nahuatl: Nimitztlazotla<br />
+        <br />99. Cherokee: Gvgeyui<br />
+        <br />100. Esperanto: Mi amas vin<br />
+        <br />Te deseo todo lo mejor este año que viene y que la pases muy bien
+        hoy
+      </h1>
+    </div>
+  </body>
+</html>
